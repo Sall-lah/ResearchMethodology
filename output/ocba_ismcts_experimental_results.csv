@@ -1,0 +1,58 @@
+experiment,game,algorithm,budget_N,pcs_pct,pcs_se_pct,eoc_chips,fold_share_pct,top1_share_pct,top2_share_pct,top2_combined_pct,exploitability_mean,exploitability_std,utility_p0,itr_per_sec,cumulative_touches,mbb_per_game_mean,mbb_per_game_ci95,p_value
+Exp1_Root_PCS_EOC,Leduc Poker,UCT,30,48.0,2.67,0.3268,18.29,39.68,27.68,67.35,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCT,50,52.57,2.67,0.3308,17.66,40.9,26.75,67.66,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCT,100,60.57,2.61,0.2894,18.99,44.72,25.06,69.79,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCT,150,62.0,2.59,0.2368,19.97,47.36,23.85,71.21,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCT,250,70.0,2.45,0.1837,21.31,50.82,22.66,73.48,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCT,500,74.0,2.34,0.1301,23.3,54.67,21.6,76.26,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCT,1000,82.0,2.05,0.08,25.08,58.31,21.15,79.46,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCB-C,30,57.14,2.65,0.3187,12.07,43.85,21.59,65.44,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCB-C,50,56.86,2.65,0.3258,11.41,47.69,17.96,65.65,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCB-C,100,61.14,2.61,0.2781,18.01,52.6,14.91,67.51,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCB-C,150,63.71,2.57,0.2663,21.89,55.17,14.02,69.19,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCB-C,250,67.71,2.5,0.238,25.09,58.25,13.6,71.85,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCB-C,500,70.86,2.43,0.2324,27.53,62.46,13.17,75.64,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,UCB-C,1000,76.29,2.27,0.1402,28.77,66.51,13.03,79.53,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,OCBA,30,65.43,2.54,0.2149,11.39,45.74,28.21,73.95,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,OCBA,50,68.57,2.48,0.1592,8.42,45.89,27.09,72.98,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,OCBA,100,72.57,2.38,0.1827,5.76,44.29,25.13,69.42,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,OCBA,150,76.29,2.27,0.1427,4.72,43.39,23.76,67.15,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,OCBA,250,77.71,2.22,0.1405,3.73,42.01,22.21,64.22,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,OCBA,500,85.14,1.9,0.0611,2.86,40.61,20.44,61.05,,,,,,,,
+Exp1_Root_PCS_EOC,Leduc Poker,OCBA,1000,88.57,1.7,0.0167,2.23,39.75,19.5,59.25,,,,,,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCT,100,,,,,,,,2.79421,0.28687,-0.04406,5263.5,409.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCT,250,,,,,,,,2.61362,0.13185,-0.02125,5263.5,1042.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCT,500,,,,,,,,2.57814,0.14717,0.00403,5263.5,2100.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCT,1000,,,,,,,,2.57394,0.10834,-0.1587,5263.5,4293.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCT,2500,,,,,,,,2.04478,0.04724,-0.17084,5263.5,10889.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCT,5000,,,,,,,,1.58427,0.04452,-0.12407,5263.5,21694.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCT,10000,,,,,,,,1.14435,0.08428,-0.13348,5263.5,43271.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCB-C,100,,,,,,,,3.21411,0.16699,0.0209,5753.5,434.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCB-C,250,,,,,,,,3.28418,0.1333,-0.00883,5753.5,1155.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCB-C,500,,,,,,,,2.98863,0.11909,-0.0049,5753.5,2262.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCB-C,1000,,,,,,,,2.49613,0.13175,-0.15454,5753.5,4452.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCB-C,2500,,,,,,,,2.09097,0.36017,-0.13299,5753.5,10594.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCB-C,5000,,,,,,,,2.03633,0.39677,-0.02775,5753.5,20452.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,UCB-C,10000,,,,,,,,2.05718,0.39482,0.0012,5753.5,40281.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,OCBA,100,,,,,,,,2.70347,0.40491,-0.06688,3175.4,426.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,OCBA,250,,,,,,,,2.62267,0.54203,-0.19284,3175.4,1181.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,OCBA,500,,,,,,,,2.89459,0.19104,-0.21909,3175.4,2442.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,OCBA,1000,,,,,,,,2.39434,0.33661,-0.12337,3175.4,5077.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,OCBA,2500,,,,,,,,1.75445,0.21879,-0.03931,3175.4,13147.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,OCBA,5000,,,,,,,,1.4806,0.16067,-0.20092,3175.4,26787.0,,,
+Exp2_Exploitability_Convergence,Leduc Poker,OCBA,10000,,,,,,,,1.32485,0.10896,-0.16708,3175.4,54478.0,,,
+Exp3_Factorial_Ablation,Leduc Poker,UCB-C + AvgBackup (Baseline),250,70.33,,0.1765,,,,,2.0531,,,,,,,
+Exp3_Factorial_Ablation,Leduc Poker,UCB-C + BellmanBackup,250,73.67,,0.1613,,,,,2.1369,,,,,,,
+Exp3_Factorial_Ablation,Leduc Poker,OCBA + AvgBackup,250,40.0,,0.3647,,,,,1.1796,,,,,,,
+Exp3_Factorial_Ablation,Leduc Poker,OCBA + BellmanBackup (Full OCBA-ISMCTS),250,77.67,,0.1263,,,,,1.2119,,,,,,,
+Exp3_Factorial_Ablation,Leduc Poker,"OCBA (n0=2, sigma0^2=2)",250,81.0,,0.0673,,,,,1.2266,,,,,,,
+Exp3_Factorial_Ablation,Leduc Poker,"OCBA (n0=4, sigma0^2=20)",250,82.67,,0.0696,,,,,1.1263,,,,,,,
+Exp4_Duplicate_HeadToHead,Leduc Poker,OCBA vs. UCB-C,1000,,,,,,,,,,,,,141.78,22.6,2.5593e-12
+Exp4_Duplicate_HeadToHead,Leduc Poker,OCBA vs. UCT,1000,,,,,,,,,,,,,252.52,13.11,2.0455e-23
+Exp4_Duplicate_HeadToHead,Leduc Poker,UCB-C vs. UCT,1000,,,,,,,,,,,,,129.15,7.86,8.7314e-22
+Exp4_Duplicate_HeadToHead,Leduc Poker,OCBA vs. UCB-C,2500,,,,,,,,,,,,,74.28,30.79,4.3877e-05
+Exp4_Duplicate_HeadToHead,Leduc Poker,OCBA vs. UCT,2500,,,,,,,,,,,,,182.34,7.09,2.0978e-26
+Exp4_Duplicate_HeadToHead,Leduc Poker,UCB-C vs. UCT,2500,,,,,,,,,,,,,78.07,7.28,1.7993e-17
+Exp4_Duplicate_HeadToHead,Leduc Poker,OCBA vs. UCB-C,5000,,,,,,,,,,,,,36.78,20.72,0.0012267
+Exp4_Duplicate_HeadToHead,Leduc Poker,OCBA vs. UCT,5000,,,,,,,,,,,,,116.87,8.04,1.5467e-20
+Exp4_Duplicate_HeadToHead,Leduc Poker,UCB-C vs. UCT,5000,,,,,,,,,,,,,45.95,8.38,4.2064e-11

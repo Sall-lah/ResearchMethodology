@@ -1,0 +1,289 @@
+game,infoset_key,acting_player,round,num_legal_actions,legal_actions,optimal_action,top2_value_gap_chips,q_action_0,q_action_1,q_action_2,nash_prob_action_0,nash_prob_action_1,nash_prob_action_2
+Leduc Poker,[Observer: 0][Private: 0][Round 1][Player: 0][Pot: 2][Money: 99 99][Round1: ][Round2: ],0,1,2,c/b,c,0.00091,-0.8352,-0.83611,,0.92641,0.07359,
+Leduc Poker,[Observer: 1][Private: 0][Round 1][Player: 1][Pot: 2][Money: 99 99][Round1: 1][Round2: ],1,1,2,c/b,b,0.00152,-0.32533,-0.32381,,0.701,0.299,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 1][Round1: 1 1][Round2: ],0,2,2,c/b,c,0.00128,-0.23569,-0.23697,,0.80481,0.19519,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 1][Round1: 1 1][Round2: 1],1,2,2,c/b,c,0.00036,-0.45162,-0.45198,,0.92854,0.07146,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 1][Round1: 1 1][Round2: 1 2],0,2,3,f/c/r,f,2.75183,-1.0,-3.75183,-5.50513,1.0,0.0,0.0
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 1 1][Round2: 1 2 2],1,2,2,f/c,f,3.99976,-5.0,-8.99976,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 1][Round1: 1 1][Round2: 2],1,2,3,f/c/r,f,0.01571,-1.0,-2.14844,-1.01571,0.96441,0.0,0.03559
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 1 1][Round2: 2 2],0,2,2,f/c,f,2.72056,-5.0,-7.72056,,0.99997,3e-05,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 2][Round1: 1 1][Round2: ],0,2,2,c/b,b,5e-05,-0.30568,-0.30563,,0.92525,0.07475,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 2][Round1: 1 1][Round2: 1],1,2,2,c/b,c,0.0078,-0.20157,-0.20937,,0.99262,0.00738,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 2][Round1: 1 1][Round2: 1 2],0,2,3,f/c/r,f,3.68683,-1.0,-4.68683,-8.12311,1.0,0.0,0.0
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 1 1][Round2: 1 2 2],1,2,2,f/c,f,3.99935,-5.0,-8.99935,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 2][Round1: 1 1][Round2: 2],1,2,3,f/c/r,f,3.43888,-1.0,-4.43888,-7.29207,1.0,0.0,0.0
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 1 1][Round2: 2 2],0,2,2,f/c,f,3.33081,-5.0,-8.33081,,1.0,0.0,
+Leduc Poker,[Observer: 0][Private: 0][Round 1][Player: 0][Pot: 4][Money: 99 97][Round1: 1 2][Round2: ],0,1,3,f/c/r,f,0.00075,-1.0,-1.00075,-1.00203,0.94599,0.03583,0.01818
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 1][Round1: 1 2 1][Round2: ],0,2,2,c/b,b,0.08336,-2.59192,-2.50856,,0.00472,0.99528,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 1][Round1: 1 2 1][Round2: 1],1,2,2,c/b,b,0.02378,-2.96223,-2.93845,,0.60818,0.39182,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 1][Round1: 1 2 1][Round2: 1 2],0,2,3,f/c/r,r,0.44058,-3.0,-6.51125,-2.55942,0.3107,1e-05,0.68929
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 1][Round1: 1 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.0761,-7.0,-10.0761,,0.99983,0.00017,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 1][Round1: 1 2 1][Round2: 2],1,2,3,f/c/r,f,0.00518,-3.0,-6.41121,-3.00518,0.8662,1e-05,0.13379
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 1][Round1: 1 2 1][Round2: 2 2],0,2,2,f/c,f,3.50529,-7.0,-10.50529,,0.99997,3e-05,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 2][Round1: 1 2 1][Round2: ],0,2,2,c/b,c,0.00853,-2.86758,-2.87611,,0.98413,0.01587,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 2][Round1: 1 2 1][Round2: 1],1,2,2,c/b,b,0.00115,-2.81928,-2.81813,,0.44256,0.55744,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 2][Round1: 1 2 1][Round2: 1 2],0,2,3,f/c/r,f,1.18126,-3.0,-6.27578,-4.18126,0.99993,0.0,7e-05
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 2][Round1: 1 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.99965,-7.0,-10.99965,,0.99996,4e-05,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 2][Round1: 1 2 1][Round2: 2],1,2,3,f/c/r,f,0.18883,-3.0,-6.39947,-3.18883,0.98472,1e-05,0.01528
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 2][Round1: 1 2 1][Round2: 2 2],0,2,2,f/c,f,3.95007,-7.0,-10.95007,,0.99803,0.00197,
+Leduc Poker,[Observer: 1][Private: 0][Round 1][Player: 1][Pot: 8][Money: 95 97][Round1: 1 2 2][Round2: ],1,1,2,f/c,c,1.3042,-3.0,-1.6958,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 1][Round1: 1 2 2 1][Round2: ],0,2,2,c/b,c,0.06964,-4.55138,-4.62102,,0.9999,0.0001,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 1][Round1: 1 2 2 1][Round2: 1],1,2,2,c/b,c,0.00618,-4.78674,-4.79292,,0.94475,0.05525,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 1 2 2 1][Round2: 1 2],0,2,3,f/c/r,f,0.0039,-5.0,-8.92715,-5.0039,0.78959,0.0,0.21041
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 1][Round1: 1 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,2.94573,-9.0,-11.94573,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 1 2 2 1][Round2: 2],1,2,3,f/c/r,f,0.68465,-5.0,-8.91025,-5.68465,0.79827,0.0001,0.20163
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 1][Round1: 1 2 2 1][Round2: 2 2],0,2,2,f/c,f,3.02134,-9.0,-12.02134,,0.9989,0.0011,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 2][Round1: 1 2 2 1][Round2: ],0,2,2,c/b,b,2.56446,-4.74188,-2.17742,,4e-05,0.99996,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 2][Round1: 1 2 2 1][Round2: 1],1,2,2,c/b,c,0.08419,-4.94227,-5.02646,,0.51759,0.48241,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 1 2 2 1][Round2: 1 2],0,2,3,f/c/r,f,2.94138,-5.0,-7.94138,-9.17824,0.00219,0.00219,0.99563
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 2][Round1: 1 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.42258,-9.0,-12.42258,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 1 2 2 1][Round2: 2],1,2,3,f/c/r,f,0.01235,-5.0,-8.42939,-5.01235,0.81205,0.0,0.18795
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 2][Round1: 1 2 2 1][Round2: 2 2],0,2,2,f/c,f,3.03362,-9.0,-12.03362,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 1][Player: 1][Pot: 4][Money: 97 99][Round1: 2][Round2: ],1,1,3,f/c/r,r,0.00084,-1.0,-1.00026,-0.99916,0.81851,0.12655,0.05494
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 1][Round1: 2 1][Round2: ],0,2,2,c/b,b,0.46289,-2.99943,-2.53654,,0.00046,0.99954,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 1][Round1: 2 1][Round2: 1],1,2,2,c/b,b,0.08637,-2.99995,-2.91357,,0.00239,0.99761,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 1][Round1: 2 1][Round2: 1 2],0,2,3,f/c/r,f,2.83384,-3.0,-5.83384,-8.00038,0.98325,0.00011,0.01664
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 1][Round1: 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.99998,-7.0,-10.99998,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 1][Round1: 2 1][Round2: 2],1,2,3,f/c/r,f,2.83691,-3.0,-5.83691,-8.00749,1.0,0.0,0.0
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 1][Round1: 2 1][Round2: 2 2],0,2,2,f/c,f,4.0,-7.0,-11.0,,1.0,0.0,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 2][Round1: 2 1][Round2: ],0,2,2,c/b,b,0.16211,-1.85469,-1.69258,,0.00201,0.99799,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 2][Round1: 2 1][Round2: 1],1,2,2,c/b,c,0.00036,-2.99954,-2.9999,,0.61625,0.38375,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 2][Round1: 2 1][Round2: 1 2],0,2,3,f/c/r,r,1.9565,-3.0,-6.63811,-1.0435,0.0325,3e-05,0.96746
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 2][Round1: 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.98902,-7.0,-10.98902,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 2][Round1: 2 1][Round2: 2],1,2,3,f/c/r,f,0.00277,-3.0,-6.61811,-3.00277,0.63257,0.0,0.36743
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 2][Round1: 2 1][Round2: 2 2],0,2,2,f/c,f,2.90216,-7.0,-9.90216,,1.0,0.0,
+Leduc Poker,[Observer: 0][Private: 0][Round 1][Player: 0][Pot: 8][Money: 97 95][Round1: 2 2][Round2: ],0,1,2,f/c,c,1.09502,-3.0,-1.90498,,5e-05,0.99995,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 1][Round1: 2 2 1][Round2: ],0,2,2,c/b,b,0.00139,-4.82673,-4.82533,,0.87665,0.12335,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 1][Round1: 2 2 1][Round2: 1],1,2,2,c/b,c,2.71706,-4.34578,-7.06284,,0.99944,0.00056,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 2 2 1][Round2: 1 2],0,2,3,f/c/r,f,0.80695,-5.0,-8.99972,-5.80695,0.99993,0.0,7e-05
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 1][Round1: 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.96874,-9.0,-12.96874,,0.99936,0.00064,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 2 2 1][Round2: 2],1,2,3,f/c/r,r,0.00113,-5.0,-8.95537,-4.99887,0.5765,0.0,0.4235
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 1][Round1: 2 2 1][Round2: 2 2],0,2,2,f/c,f,3.38467,-9.0,-12.38467,,1.0,0.0,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 2][Round1: 2 2 1][Round2: ],0,2,2,c/b,c,0.00229,-4.94522,-4.94751,,0.44437,0.55563,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 2][Round1: 2 2 1][Round2: 1],1,2,2,c/b,b,3.55399,-4.90225,-1.34826,,2e-05,0.99998,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 2 2 1][Round2: 1 2],0,2,3,f/c/r,r,0.07918,-5.0,-8.47916,-4.92082,0.037,0.0,0.963
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 2][Round1: 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,2.92377,-9.0,-11.92377,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 2 2 1][Round2: 2],1,2,3,f/c/r,f,0.01562,-5.0,-8.42213,-5.01562,0.7,0.0,0.3
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 2][Round1: 2 2 1][Round2: 2 2],0,2,2,f/c,f,3.55845,-9.0,-12.55845,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 1][Player: 1][Pot: 2][Money: 99 99][Round1: 1][Round2: ],1,1,2,c/b,b,0.00255,0.3975,0.40005,,0.15057,0.84943,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 0][Round1: 1 1][Round2: ],0,2,2,c/b,c,5e-05,1.00009,1.00004,,0.80574,0.19426,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 0][Round1: 1 1][Round2: 1],1,2,2,c/b,c,1.16567,-0.82671,-1.99238,,0.99999,1e-05,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 0][Round1: 1 1][Round2: 1 2],0,2,3,f/c/r,r,1.81198,-1.0,5.0,6.81198,0.0,0.0,1.0
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 0][Round1: 1 1][Round2: 1 2 2],1,2,2,f/c,f,4.0,-5.0,-9.0,,0.99552,0.00448,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 0][Round1: 1 1][Round2: 2],1,2,3,f/c/r,f,3.99995,-1.0,-4.99995,-8.99987,1.0,0.0,0.0
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 0][Round1: 1 1][Round2: 2 2],0,2,2,f/c,c,14.0,-5.0,9.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 1][Round1: 1 1][Round2: 1],1,2,2,c/b,b,0.41544,1.0,1.41544,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 1 1][Round2: 1 2 2],1,2,2,f/c,c,14.0,-5.0,9.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 1][Round1: 1 1][Round2: 2],1,2,3,f/c/r,r,0.00079,-1.0,5.0,5.00079,0.0,0.0001,0.9999
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 2][Round1: 1 1][Round2: 1],1,2,2,c/b,b,1e-05,0.94063,0.94064,,0.74284,0.25716,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 1 1][Round2: 1 2 2],1,2,2,f/c,c,5.00065,-5.0,0.00065,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 2][Round1: 1 1][Round2: 2],1,2,3,f/c/r,c,0.00071,-1.0,-0.99929,-2.80581,0.27593,0.72404,3e-05
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 0][Round1: 1 2 1][Round2: ],0,2,2,c/b,b,0.00331,4.58887,4.59218,,0.10175,0.89825,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 0][Round1: 1 2 1][Round2: 1],1,2,2,c/b,b,0.00065,-1.266,-1.26534,,0.46527,0.53473,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 0][Round1: 1 2 1][Round2: 1 2],0,2,3,f/c/r,r,0.97315,-3.0,7.0,7.97315,0.0,0.0,1.0
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 0][Round1: 1 2 1][Round2: 1 2 2],1,2,2,f/c,f,0.35639,-7.0,-7.35639,,0.98415,0.01585,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 0][Round1: 1 2 1][Round2: 2],1,2,3,f/c/r,f,2.83263,-3.0,-5.83263,-7.99736,0.99999,0.0,1e-05
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 0][Round1: 1 2 1][Round2: 2 2],0,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 1][Round1: 1 2 1][Round2: 1],1,2,2,c/b,b,2.2903,3.0,5.2903,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 1][Round1: 1 2 1][Round2: 1 2 2],1,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 1][Round1: 1 2 1][Round2: 2],1,2,3,f/c/r,r,0.0001,-3.0,7.0,7.0001,0.0,0.0,1.0
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 2][Round1: 1 2 1][Round2: 1],1,2,2,c/b,c,0.00015,-0.06277,-0.06291,,0.73842,0.26158,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 2][Round1: 1 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.99853,-7.0,-10.99853,,0.99826,0.00174,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 2][Round1: 1 2 1][Round2: 2],1,2,3,f/c/r,f,0.02103,-3.0,-3.02103,-4.16137,0.55439,0.44453,0.00108
+Leduc Poker,[Observer: 1][Private: 1][Round 1][Player: 1][Pot: 8][Money: 95 97][Round1: 1 2 2][Round2: ],1,1,2,f/c,c,1.09992,-3.0,-1.90008,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 0][Round1: 1 2 2 1][Round2: ],0,2,2,c/b,b,0.22624,6.71935,6.94559,,0.0004,0.9996,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 0][Round1: 1 2 2 1][Round2: 1],1,2,2,c/b,c,2.98871,-4.43817,-7.42688,,1.0,0.0,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 0][Round1: 1 2 2 1][Round2: 1 2],0,2,3,f/c/r,r,3.30497,-5.0,9.0,12.30497,0.00019,0.00019,0.99962
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 0][Round1: 1 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.6043,-9.0,-12.6043,,0.5,0.5,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 0][Round1: 1 2 2 1][Round2: 2],1,2,3,f/c/r,f,0.39803,-5.0,-8.95289,-5.39803,0.9767,0.0,0.0233
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 0][Round1: 1 2 2 1][Round2: 2 2],0,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 1][Round1: 1 2 2 1][Round2: 1],1,2,2,c/b,b,2.66135,5.0,7.66135,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 1][Round1: 1 2 2 1][Round2: 1 2 2],1,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 1 2 2 1][Round2: 2],1,2,3,f/c/r,r,1.44959,-5.0,9.0,10.44959,0.0,0.17504,0.82496
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 2][Round1: 1 2 2 1][Round2: 1],1,2,2,c/b,c,0.96404,-1.6395,-2.60354,,0.95169,0.04831,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 2][Round1: 1 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,1.29905,-9.0,-10.29905,,0.83808,0.16192,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 1 2 2 1][Round2: 2],1,2,3,f/c/r,f,0.02448,-5.0,-5.02448,-6.33658,0.71702,0.28291,7e-05
+Leduc Poker,[Observer: 1][Private: 1][Round 1][Player: 1][Pot: 4][Money: 97 99][Round1: 2][Round2: ],1,1,3,f/c/r,c,0.00109,-1.0,-0.8748,-0.87589,5e-05,0.63152,0.36844
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 0][Round1: 2 1][Round2: ],0,2,2,c/b,b,0.10133,4.23304,4.33437,,0.00177,0.99823,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 0][Round1: 2 1][Round2: 1],1,2,2,c/b,c,1.58046,-1.96442,-3.54487,,0.99999,1e-05,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 0][Round1: 2 1][Round2: 1 2],0,2,3,f/c/r,r,2.8873,-3.0,7.0,9.8873,3e-05,3e-05,0.99994
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 0][Round1: 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.97622,-7.0,-10.97622,,0.99761,0.00239,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 0][Round1: 2 1][Round2: 2],1,2,3,f/c/r,f,0.37273,-3.0,-6.78043,-3.37273,0.98006,0.0,0.01994
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 0][Round1: 2 1][Round2: 2 2],0,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 1][Round1: 2 1][Round2: 1],1,2,2,c/b,b,1.96297,3.0,4.96297,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 1][Round1: 2 1][Round2: 1 2 2],1,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 1][Round1: 2 1][Round2: 2],1,2,3,f/c/r,r,9e-05,-3.0,7.0,7.00009,0.0,0.2138,0.7862
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 2][Round1: 2 1][Round2: 1],1,2,2,c/b,b,0.00496,-0.75679,-0.75183,,0.62676,0.37324,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 2][Round1: 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.79365,-7.0,-10.79365,,0.99919,0.00081,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 2][Round1: 2 1][Round2: 2],1,2,3,f/c/r,f,0.00479,-3.0,-3.00479,-3.57704,0.69677,0.30322,1e-05
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 0][Round1: 2 2 1][Round2: ],0,2,2,c/b,b,0.17886,7.18873,7.36759,,0.00016,0.99984,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 0][Round1: 2 2 1][Round2: 1],1,2,2,c/b,c,0.87003,-3.26112,-4.13115,,1.0,0.0,
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 0][Round1: 2 2 1][Round2: 1 2],0,2,3,f/c/r,r,3.87286,-5.0,9.0,12.87286,0.00016,0.00016,0.99968
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 0][Round1: 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.42209,-9.0,-12.42209,,0.5,0.5,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 0][Round1: 2 2 1][Round2: 2],1,2,3,f/c/r,f,0.83644,-5.0,-8.99999,-5.83644,0.99714,0.0,0.00286
+Leduc Poker,[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 0][Round1: 2 2 1][Round2: 2 2],0,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 1][Round1: 2 2 1][Round2: 1],1,2,2,c/b,b,3.05142,5.0,8.05142,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 1][Round1: 2 2 1][Round2: 1 2 2],1,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 2 2 1][Round2: 2],1,2,3,f/c/r,r,1.54613,-5.0,9.0,10.54613,0.0,0.0,1.0
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 2][Round1: 2 2 1][Round2: 1],1,2,2,c/b,b,0.00487,-1.33743,-1.33256,,0.57408,0.42592,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 2][Round1: 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,0.02419,-9.0,-9.02419,,0.93583,0.06417,
+Leduc Poker,[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 2 2 1][Round2: 2],1,2,3,f/c/r,f,0.00392,-5.0,-5.00392,-6.32001,0.48693,0.51303,4e-05
+Leduc Poker,[Observer: 1][Private: 2][Round 1][Player: 1][Pot: 2][Money: 99 99][Round1: 1][Round2: ],1,1,2,c/b,b,0.05745,1.00586,1.06331,,3e-05,0.99997,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 0][Round1: 1 1][Round2: 1],1,2,2,c/b,c,1.81405,-0.15074,-1.96479,,0.962,0.038,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 0][Round1: 1 1][Round2: 1 2 2],1,2,2,f/c,f,3.99999,-5.0,-8.99999,,0.00541,0.99459,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 0][Round1: 1 1][Round2: 2],1,2,3,f/c/r,f,3.99981,-1.0,-4.99981,-8.99973,0.94155,0.05817,0.00027
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 1][Round1: 1 1][Round2: 1],1,2,2,c/b,c,0.18838,0.73556,0.54718,,0.962,0.038,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 1 1][Round2: 1 2 2],1,2,2,f/c,f,3.99855,-5.0,-8.99855,,0.00541,0.99459,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 1][Round1: 1 1][Round2: 2],1,2,3,f/c/r,c,1.09402,-1.0,2.2644,1.17039,0.0693,0.90819,0.02251
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 2][Round1: 1 1][Round2: 1],1,2,2,c/b,b,0.53544,1.0,1.53544,,0.00041,0.99959,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 1 1][Round2: 1 2 2],1,2,2,f/c,c,14.0,-5.0,9.0,,0.00021,0.99979,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 2][Round1: 1 1][Round2: 2],1,2,3,f/c/r,r,2.68868,-1.0,5.0,7.68868,0.00247,0.01324,0.9843
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 0][Round1: 1 2 1][Round2: 1],1,2,2,c/b,c,0.00037,2.50849,2.50812,,0.86335,0.13665,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 0][Round1: 1 2 1][Round2: 1 2 2],1,2,2,f/c,c,6.96108,-7.0,-0.03892,,0.0007,0.9993,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 0][Round1: 1 2 1][Round2: 2],1,2,3,f/c/r,c,0.00323,-3.0,-2.99677,-5.85264,0.26386,0.73613,1e-05
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 1][Round1: 1 2 1][Round2: 1],1,2,2,c/b,b,0.09065,-0.36683,-0.27618,,0.64432,0.35568,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 1][Round1: 1 2 1][Round2: 1 2 2],1,2,2,f/c,f,0.57458,-7.0,-7.57458,,0.94142,0.05858,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 1][Round1: 1 2 1][Round2: 2],1,2,3,f/c/r,f,0.0011,-3.0,-3.0011,-4.06644,0.57755,0.42242,3e-05
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 2][Round1: 1 2 1][Round2: 1],1,2,2,c/b,b,1.93344,3.0,4.93344,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 2][Round1: 1 2 1][Round2: 1 2 2],1,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 2][Round1: 1 2 1][Round2: 2],1,2,3,f/c/r,r,0.01185,-3.0,7.0,7.01185,0.0,0.0,1.0
+Leduc Poker,[Observer: 1][Private: 2][Round 1][Player: 1][Pot: 8][Money: 95 97][Round1: 1 2 2][Round2: ],1,1,2,f/c,c,4.29394,-3.0,1.29394,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 0][Round1: 1 2 2 1][Round2: 1],1,2,2,c/b,c,0.0002,1.68058,1.68038,,0.5647,0.4353,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 0][Round1: 1 2 2 1][Round2: 1 2 2],1,2,2,f/c,c,2.12243,-9.0,-6.87757,,0.17376,0.82624,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 0][Round1: 1 2 2 1][Round2: 2],1,2,3,f/c/r,c,0.07679,-5.0,-4.92321,-5.00226,0.17475,0.79052,0.03473
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 1][Round1: 1 2 2 1][Round2: 1],1,2,2,c/b,b,0.0139,-0.12525,-0.11134,,0.41244,0.58756,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 1][Round1: 1 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,0.02867,-9.0,-9.02867,,0.61724,0.38276,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 1 2 2 1][Round2: 2],1,2,3,f/c/r,f,0.42501,-5.0,-5.42501,-6.01021,0.37304,0.60706,0.0199
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 2][Round1: 1 2 2 1][Round2: 1],1,2,2,c/b,b,2.75057,5.0,7.75057,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 2][Round1: 1 2 2 1][Round2: 1 2 2],1,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 1 2 2 1][Round2: 2],1,2,3,f/c/r,r,0.00133,-5.0,9.0,9.00133,0.0,0.30031,0.69969
+Leduc Poker,[Observer: 1][Private: 2][Round 1][Player: 1][Pot: 4][Money: 97 99][Round1: 2][Round2: ],1,1,3,f/c/r,c,0.00065,-1.0,1.3678,1.36715,0.0,0.41939,0.58061
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 0][Round1: 2 1][Round2: 1],1,2,2,c/b,b,2e-05,2.03472,2.03474,,0.5514,0.4486,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 0][Round1: 2 1][Round2: 1 2 2],1,2,2,f/c,f,0.25711,-7.0,-7.25711,,0.27814,0.72186,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 0][Round1: 2 1][Round2: 2],1,2,3,f/c/r,c,0.0194,-3.0,-2.9806,-3.15653,0.23782,0.74849,0.01369
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 1][Round1: 2 1][Round2: 1],1,2,2,c/b,c,0.2961,-0.98958,-1.28567,,0.99994,6e-05,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 1][Round1: 2 1][Round2: 1 2 2],1,2,2,f/c,f,3.99989,-7.0,-10.99989,,0.77249,0.22751,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 1][Round1: 2 1][Round2: 2],1,2,3,f/c/r,f,0.01004,-3.0,-3.01004,-5.86967,0.69887,0.30113,0.0
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 2][Round1: 2 1][Round2: 1],1,2,2,c/b,b,2.1511,3.0,5.1511,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 2][Round1: 2 1][Round2: 1 2 2],1,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 2][Round1: 2 1][Round2: 2],1,2,3,f/c/r,r,0.66108,-3.0,7.0,7.66108,0.0,0.0,1.0
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 0][Round1: 2 2 1][Round2: 1],1,2,2,c/b,c,4e-05,3.40398,3.40394,,0.54558,0.45442,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 0][Round1: 2 2 1][Round2: 1 2 2],1,2,2,f/c,c,2.58062,-9.0,-6.41938,,0.03178,0.96822,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 0][Round1: 2 2 1][Round2: 2],1,2,3,f/c/r,c,0.04534,-5.0,-4.95466,-5.03289,0.06742,0.90128,0.03129
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 1][Round1: 2 2 1][Round2: 1],1,2,2,c/b,b,0.00357,1.8598,1.86336,,0.48565,0.51435,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 1][Round1: 2 2 1][Round2: 1 2 2],1,2,2,f/c,f,0.56667,-9.0,-9.56667,,0.52861,0.47139,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 2 2 1][Round2: 2],1,2,3,f/c/r,c,0.00033,-5.0,-4.99967,-5.0023,0.37963,0.53433,0.08603
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 2][Round1: 2 2 1][Round2: 1],1,2,2,c/b,b,1.48635,5.0,6.48635,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 2][Round1: 2 2 1][Round2: 1 2 2],1,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 2 2 1][Round2: 2],1,2,3,f/c/r,r,0.00012,-5.0,9.0,9.00012,0.0,0.19261,0.80739
+Leduc Poker,[Observer: 0][Private: 1][Round 1][Player: 0][Pot: 2][Money: 99 99][Round1: ][Round2: ],0,1,2,c/b,b,7e-05,-0.45788,-0.45781,,0.25937,0.74063,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 0][Round1: 1 1][Round2: ],0,2,2,c/b,c,3.11561,-0.8232,-3.93881,,0.99999,1e-05,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 0][Round1: 1 1][Round2: 1],1,2,2,c/b,b,1e-05,1.0,1.00001,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 0][Round1: 1 1][Round2: 1 2],0,2,3,f/c/r,f,3.99999,-1.0,-4.99999,-8.99997,1.0,0.0,0.0
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 0][Round1: 1 1][Round2: 1 2 2],1,2,2,f/c,c,14.0,-5.0,9.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 0][Round1: 1 1][Round2: 2],1,2,3,f/c/r,r,0.0414,-1.0,5.0,5.0414,0.0,0.29851,0.70149
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 0][Round1: 1 1][Round2: 2 2],0,2,2,f/c,f,4.0,-5.0,-9.0,,0.99658,0.00342,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 1][Round1: 1 1][Round2: ],0,2,2,c/b,c,0.00096,1.28584,1.28488,,0.47496,0.52504,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 1][Round1: 1 1][Round2: 1 2],0,2,3,f/c/r,r,9e-05,-1.0,5.0,5.00009,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 1 1][Round2: 2 2],0,2,2,f/c,c,14.0,-5.0,9.0,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 2][Round1: 1 1][Round2: ],0,2,2,c/b,b,5e-05,0.92958,0.92964,,0.41715,0.58285,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 2][Round1: 1 1][Round2: 1 2],0,2,3,f/c/r,c,0.00231,-1.0,1.05135,1.04904,6e-05,0.80561,0.19434
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 1 1][Round2: 2 2],0,2,2,f/c,f,0.19335,-5.0,-5.19335,,0.01994,0.98006,
+Leduc Poker,[Observer: 0][Private: 1][Round 1][Player: 0][Pot: 4][Money: 99 97][Round1: 1 2][Round2: ],0,1,3,f/c/r,r,0.00036,-1.0,-0.90287,-0.9025,0.00024,0.84613,0.15363
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 0][Round1: 1 2 1][Round2: ],0,2,2,c/b,c,0.00248,-2.62341,-2.62589,,0.9728,0.0272,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 0][Round1: 1 2 1][Round2: 1],1,2,2,c/b,b,1.09897,3.0,4.09897,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 0][Round1: 1 2 1][Round2: 1 2],0,2,3,f/c/r,f,0.08098,-3.0,-3.90259,-3.08098,0.99215,0.0,0.00785
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 0][Round1: 1 2 1][Round2: 1 2 2],1,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 0][Round1: 1 2 1][Round2: 2],1,2,3,f/c/r,r,0.00239,-3.0,7.0,7.00239,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 0][Round1: 1 2 1][Round2: 2 2],0,2,2,f/c,f,3.99958,-7.0,-10.99958,,1.0,0.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 1][Round1: 1 2 1][Round2: ],0,2,2,c/b,b,0.02708,4.5202,4.54729,,0.00535,0.99465,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 1][Round1: 1 2 1][Round2: 1 2],0,2,3,f/c/r,r,0.17643,-3.0,7.0,7.17643,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 1][Round1: 1 2 1][Round2: 2 2],0,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 2][Round1: 1 2 1][Round2: ],0,2,2,c/b,c,0.00752,-1.58223,-1.58975,,0.99511,0.00489,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 2][Round1: 1 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.00016,-3.0,-2.99984,-4.57305,0.44437,0.55563,0.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 2][Round1: 1 2 1][Round2: 2 2],0,2,2,f/c,f,3.79106,-7.0,-10.79106,,0.99655,0.00345,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 0][Round1: 1 2 2 1][Round2: ],0,2,2,c/b,c,0.10573,-3.651,-3.75673,,0.99443,0.00557,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 0][Round1: 1 2 2 1][Round2: 1],1,2,2,c/b,b,3.19195,5.0,8.19195,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 0][Round1: 1 2 2 1][Round2: 1 2],0,2,3,f/c/r,f,4.0,-5.0,-9.0,-10.15459,0.99999,0.0,1e-05
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 0][Round1: 1 2 2 1][Round2: 1 2 2],1,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 0][Round1: 1 2 2 1][Round2: 2],1,2,3,f/c/r,r,1.69388,-5.0,9.0,10.69388,0.0,0.00035,0.99965
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 0][Round1: 1 2 2 1][Round2: 2 2],0,2,2,f/c,f,3.337,-9.0,-12.337,,0.99999,1e-05,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 1][Round1: 1 2 2 1][Round2: ],0,2,2,c/b,c,0.1894,7.55263,7.36323,,0.9979,0.0021,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 1 2 2 1][Round2: 1 2],0,2,3,f/c/r,r,1.48916,-5.0,9.0,10.48916,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 1][Round1: 1 2 2 1][Round2: 2 2],0,2,2,f/c,c,22.0,-9.0,13.0,,2e-05,0.99998,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 2][Round1: 1 2 2 1][Round2: ],0,2,2,c/b,b,0.12965,-1.98405,-1.8544,,0.00049,0.99951,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 1 2 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.18358,-5.0,-4.81642,-7.59219,0.37438,0.60338,0.02224
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 2][Round1: 1 2 2 1][Round2: 2 2],0,2,2,f/c,f,0.40078,-9.0,-9.40078,,0.99953,0.00047,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 0][Round1: 2 1][Round2: ],0,2,2,c/b,c,0.06129,-1.81358,-1.87487,,0.99172,0.00828,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 0][Round1: 2 1][Round2: 1],1,2,2,c/b,b,1.94624,3.0,4.94624,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 0][Round1: 2 1][Round2: 1 2],0,2,3,f/c/r,f,3.99989,-3.0,-6.99989,-7.25324,1.0,0.0,0.0
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 0][Round1: 2 1][Round2: 1 2 2],1,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 0][Round1: 2 1][Round2: 2],1,2,3,f/c/r,r,1.2238,-3.0,7.0,8.2238,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 0][Round1: 2 1][Round2: 2 2],0,2,2,f/c,f,3.08037,-7.0,-10.08037,,1.0,0.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 1][Round1: 2 1][Round2: ],0,2,2,c/b,b,0.0001,3.92522,3.92532,,0.50165,0.49835,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 1][Round1: 2 1][Round2: 1 2],0,2,3,f/c/r,r,0.00018,-3.0,7.0,7.00018,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 1][Round1: 2 1][Round2: 2 2],0,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 2][Round1: 2 1][Round2: ],0,2,2,c/b,b,0.00118,-1.37109,-1.36991,,0.55605,0.44395,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 2][Round1: 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.00113,-3.0,-2.99887,-3.0373,0.46779,0.52714,0.00507
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 2][Round1: 2 1][Round2: 2 2],0,2,2,f/c,f,0.00695,-7.0,-7.00695,,0.79781,0.20219,
+Leduc Poker,[Observer: 0][Private: 1][Round 1][Player: 0][Pot: 8][Money: 97 95][Round1: 2 2][Round2: ],0,1,2,f/c,c,1.37979,-3.0,-1.62021,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 0][Round1: 2 2 1][Round2: ],0,2,2,c/b,c,1.22499,-3.83745,-5.06244,,1.0,0.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 0][Round1: 2 2 1][Round2: 1],1,2,2,c/b,b,1.93572,5.0,6.93572,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 0][Round1: 2 2 1][Round2: 1 2],0,2,3,f/c/r,f,4.0,-5.0,-9.0,-12.36669,1.0,0.0,0.0
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 0][Round1: 2 2 1][Round2: 1 2 2],1,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 1][Private: 0][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 0][Round1: 2 2 1][Round2: 2],1,2,3,f/c/r,r,1.89989,-5.0,9.0,10.89989,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 0][Round1: 2 2 1][Round2: 2 2],0,2,2,f/c,f,3.85179,-9.0,-12.85179,,0.99055,0.00945,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 1][Round1: 2 2 1][Round2: ],0,2,2,c/b,b,0.1085,7.76572,7.87422,,0.00152,0.99848,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 2 2 1][Round2: 1 2],0,2,3,f/c/r,r,1.88537,-5.0,9.0,10.88537,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 1][Round1: 2 2 1][Round2: 2 2],0,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 2][Round1: 2 2 1][Round2: ],0,2,2,c/b,c,0.00396,-4.00072,-4.00468,,0.87157,0.12843,
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 2 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.00071,-5.0,-4.99929,-6.18022,0.70716,0.29284,0.0
+Leduc Poker,[Observer: 0][Private: 1][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 2][Round1: 2 2 1][Round2: 2 2],0,2,2,f/c,f,2.29137,-9.0,-11.29137,,0.99996,4e-05,
+Leduc Poker,[Observer: 0][Private: 2][Round 1][Player: 0][Pot: 2][Money: 99 99][Round1: ][Round2: ],0,1,2,c/b,c,0.00012,1.03799,1.03786,,0.24544,0.75456,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 0][Round1: 1 1][Round2: ],0,2,2,c/b,c,2.7979,-0.399,-3.1969,,1.0,0.0,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 0][Round1: 1 1][Round2: 1 2],0,2,3,f/c/r,f,3.99996,-1.0,-4.99996,-8.99993,1.0,0.0,0.0
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 0][Round1: 1 1][Round2: 2 2],0,2,2,f/c,f,4.0,-5.0,-9.0,,0.35015,0.64985,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 1][Round1: 1 1][Round2: ],0,2,2,c/b,c,0.38962,0.67697,0.28735,,0.99988,0.00012,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 1][Round1: 1 1][Round2: 1 2],0,2,3,f/c/r,f,0.00465,-1.0,-1.00465,-3.40651,0.58066,0.41931,3e-05
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 1 1][Round2: 2 2],0,2,2,f/c,c,0.48083,-5.0,-4.51917,,0.00972,0.99028,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 2][Round1: 1 1][Round2: ],0,2,2,c/b,b,0.12409,1.38806,1.51215,,2e-05,0.99998,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 2][Round1: 1 1][Round2: 1 2],0,2,3,f/c/r,r,3.52831,-1.0,5.0,8.52831,0.00084,0.00084,0.99831
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 1 1][Round2: 2 2],0,2,2,f/c,c,14.0,-5.0,9.0,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 2][Round 1][Player: 0][Pot: 4][Money: 99 97][Round1: 1 2][Round2: ],0,1,3,f/c/r,r,0.00244,-1.0,1.27773,1.28016,0.0,0.31067,0.68933
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 0][Round1: 1 2 1][Round2: ],0,2,2,c/b,c,0.94817,2.21404,1.26587,,0.99994,6e-05,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 0][Round1: 1 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.84648,-3.0,3.17394,2.32746,1e-05,0.99994,5e-05
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 0][Round1: 1 2 1][Round2: 2 2],0,2,2,f/c,f,3.99807,-7.0,-10.99807,,0.18818,0.81182,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 1][Round1: 1 2 1][Round2: ],0,2,2,c/b,c,0.00199,-1.31354,-1.31553,,0.07281,0.92719,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 1][Round1: 1 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.00859,-3.0,-2.99141,-3.72347,0.45043,0.54928,0.00028
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 1][Round1: 1 2 1][Round2: 2 2],0,2,2,f/c,f,2.10594,-7.0,-9.10594,,0.99998,2e-05,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 2][Round1: 1 2 1][Round2: ],0,2,2,c/b,c,0.00245,4.35581,4.35336,,0.95454,0.04546,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 2][Round1: 1 2 1][Round2: 1 2],0,2,3,f/c/r,r,0.00405,-3.0,7.0,7.00405,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 2][Round1: 1 2 1][Round2: 2 2],0,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 0][Round1: 1 2 2 1][Round2: ],0,2,2,c/b,b,0.00231,1.93583,1.93813,,0.92501,0.07499,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 0][Round1: 1 2 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.70176,-5.0,-3.66479,-4.36654,0.0,0.99998,2e-05
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 0][Round1: 1 2 2 1][Round2: 2 2],0,2,2,f/c,f,0.03229,-9.0,-9.03229,,0.56912,0.43088,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 1][Round1: 1 2 2 1][Round2: ],0,2,2,c/b,c,0.04297,-1.84795,-1.89092,,0.99973,0.00027,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 1 2 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.00174,-5.0,-4.99826,-5.08929,0.31148,0.68736,0.00116
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 1][Round1: 1 2 2 1][Round2: 2 2],0,2,2,f/c,c,0.03417,-9.0,-8.96583,,0.62367,0.37633,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 2][Round1: 1 2 2 1][Round2: ],0,2,2,c/b,b,0.56041,5.66847,6.22888,,7e-05,0.99993,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 1 2 2 1][Round2: 1 2],0,2,3,f/c/r,r,0.14345,-5.0,9.0,9.14345,0.00011,0.00011,0.99978
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 2][Round1: 1 2 2 1][Round2: 2 2],0,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 0][Round1: 2 1][Round2: ],0,2,2,c/b,b,0.00393,1.60495,1.60889,,0.92316,0.07684,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 0][Round1: 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.18548,-3.0,-2.81452,-3.25905,0.00049,0.99942,9e-05
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 0][Round1: 2 1][Round2: 2 2],0,2,2,f/c,f,0.08052,-7.0,-7.08052,,0.66168,0.33832,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 1][Round1: 2 1][Round2: ],0,2,2,c/b,c,0.10102,-2.03243,-2.13345,,0.99997,3e-05,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 1][Round1: 2 1][Round2: 1 2],0,2,3,f/c/r,f,0.00117,-3.0,-3.00117,-5.85844,0.50924,0.49076,0.0
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 1][Round1: 2 1][Round2: 2 2],0,2,2,f/c,f,3.99998,-7.0,-10.99998,,0.92873,0.07127,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 2][Round1: 2 1][Round2: ],0,2,2,c/b,b,0.00018,4.501,4.50117,,0.18479,0.81521,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 2][Round1: 2 1][Round2: 1 2],0,2,3,f/c/r,r,0.00268,-3.0,7.0,7.00268,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 2][Round1: 2 1][Round2: 2 2],0,2,2,f/c,c,18.0,-7.0,11.0,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 2][Round 1][Player: 0][Pot: 8][Money: 97 95][Round1: 2 2][Round2: ],0,1,2,f/c,c,4.20223,-3.0,1.20223,,0.0,1.0,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 0][Round1: 2 2 1][Round2: ],0,2,2,c/b,b,0.00199,2.32425,2.32624,,0.92039,0.07961,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 0][Round1: 2 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.45266,-5.0,-1.55118,-2.00384,0.0,0.99999,1e-05
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 0][Round1: 2 2 1][Round2: 2 2],0,2,2,f/c,f,0.13211,-9.0,-9.13211,,0.52502,0.47498,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 1][Round1: 2 2 1][Round2: ],0,2,2,c/b,b,0.00071,-2.61228,-2.61157,,0.28321,0.71679,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 2 2 1][Round2: 1 2],0,2,3,f/c/r,c,0.03042,-5.0,-4.96958,-5.04899,0.00869,0.98952,0.00179
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 1][Round1: 2 2 1][Round2: 2 2],0,2,2,f/c,f,0.00072,-9.0,-9.00072,,0.60698,0.39302,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 2][Round1: 2 2 1][Round2: ],0,2,2,c/b,b,0.00072,7.09681,7.09754,,0.46236,0.53764,
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 2 2 1][Round2: 1 2],0,2,3,f/c/r,r,0.1901,-5.0,9.0,9.1901,0.0,0.0,1.0
+Leduc Poker,[Observer: 0][Private: 2][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 2][Round1: 2 2 1][Round2: 2 2],0,2,2,f/c,c,22.0,-9.0,13.0,,0.0,1.0,
