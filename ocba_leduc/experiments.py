@@ -135,7 +135,7 @@ def run_exp3_factorial_ablation(env: LeducOpenSpielEnv, test_nodes: Sequence[Con
     configs = (
         ("UCB-C + AvgBackup (Baseline)", "UCB-C", False, 3, 8.0), ("UCB-C + BellmanBackup", "UCB-C+Bellman", True, 3, 8.0),
         ("OCBA + AvgBackup", "OCBA+AvgBackup", False, 3, 8.0), ("OCBA + BellmanBackup (Full OCBA-ISMCTS)", "OCBA", True, 3, 8.0),
-        ("OCBA (n0=2, sigma0^2=2)", "OCBA", True, 2, 2.0), ("OCBA (n0=4, sigma0^2=20)", "OCBA", True, 4, 20.0),
+        ("UCT + AvgBackup", "UCT", False, 3, 8.0), ("UCT + BellmanBackup", "UCT+Bellman", True, 3, 8.0),
     )
     records = []
     for label, pol, bell, n0, sig in configs:

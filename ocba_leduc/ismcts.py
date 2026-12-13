@@ -5,7 +5,7 @@ import pyspiel
 from open_spiel.python import policy
 from ocba_leduc.openspiel_leduc import LeducOpenSpielEnv
 
-SUPPORTED_POLICIES = ("UCT", "UCB-C", "OCBA", "UCB-C+Bellman", "OCBA+AvgBackup")
+SUPPORTED_POLICIES = ("UCT", "UCT+Bellman", "UCB-C", "OCBA", "UCB-C+Bellman", "OCBA+AvgBackup")
 
 
 @dataclass
@@ -42,7 +42,7 @@ class ISMCTSSolver:
         if policy_name not in SUPPORTED_POLICIES:
             raise ValueError(f"Unknown policy: {policy_name}")
         self.env, self.policy_name, self.n0, self.sigma0_sq, self.ucb_c = env, policy_name, n0, sigma0_sq, ucb_c
-        self.use_bellman_backup = policy_name in ("OCBA", "UCB-C+Bellman") if use_bellman_backup is None else use_bellman_backup
+        self.use_bellman_backup = policy_name in ("OCBA", "UCB-C+Bellman", "UCT+Bellman") if use_bellman_backup is None else use_bellman_backup
         self.rng = np.random.default_rng(seed)
         self.tree = {k: InfosetStats.create(acts) for k, acts in env.infoset_actions.items()}
         self.cumulative_touches = 0
@@ -140,7 +140,7 @@ class ISMCTSSolver:
             total_n = float(np.sum(st.n_visits))
             if total_n < 1.0:
                 dist = np.ones(len(st.actions), dtype=np.float64) / len(st.actions)
-            elif mode == "visits" or self.policy_name in ("UCT", "UCB-C", "UCB-C+Bellman"):
+            elif mode == "visits" or self.policy_name in ("UCT", "UCT+Bellman", "UCB-C", "UCB-C+Bellman"):
                 dist = st.n_visits / total_n
             else:
                 s_sum = float(np.sum(st.strategy_sum))
